@@ -1,4 +1,4 @@
-# Stanford Preparation
+# Princeton Preparation
 
 ## Academic Goal
 
