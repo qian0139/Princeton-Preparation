@@ -2,7 +2,7 @@
 
 ## Academic Goal
 
-Stanford University - Statistics PhD
+Princeton University - 
 
 ## Academic Background
 
